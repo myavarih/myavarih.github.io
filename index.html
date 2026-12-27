@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mohammad Yavari — AI/ML &amp; Backend Systems Engineer. Distributed Go architecture, applied deep learning, cross-platform apps, and indie games in Godot.">
+  <meta name="theme-color" content="#f3efe6">
+  <title>Mohammad Yavari — Systems, AI &amp; Interactive Craft</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="masthead-bar">
+    <div class="container masthead-inner">
+      <a class="brand" href="#top" aria-label="Mohammad Yavari home">
+        <span class="brand-stamp" aria-hidden="true">MY</span>
+        <span class="brand-meta">
+          <strong class="brand-name">Mohammad Yavari</strong>
+          <span class="brand-coords">35.6892&deg; N, 51.3890&deg; E &middot; <time id="tehran-clock" datetime="">Tehran</time></span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#projects" data-section="projects">Work</a>
+        <a href="#research" data-section="research">Research</a>
+        <a href="#skills" data-section="skills">Stack</a>
+        <a href="#background" data-section="background">Index</a>
+        <a href="#contact" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="header-tools">
+        <button type="button" id="cmd-open" class="tool-pill" aria-label="Open command palette (shortcut slash)">
+          <span>Index</span>
+          <kbd>/</kbd>
+        </button>
+        <button type="button" id="xray-toggle" class="tool-pill" aria-pressed="false" title="Toggle architectural blueprint overlay (X)">
+          <span>Grid</span>
+          <kbd>X</kbd>
+        </button>
+        <button type="button" id="theme-toggle" class="tool-pill" aria-label="Switch to dark blueprint theme" aria-pressed="false">
+          <span class="theme-label-paper">Ink</span>
+          <span class="theme-label-blueprint">Paper</span>
+        </button>
+        <button type="button" id="menu-toggle" class="tool-pill menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="top" class="hero" data-blueprint-label="SEC-00 // MASTHEAD">
+      <div class="container">
+        <div class="hero-top-strip">
+          <span>NO. 01 &mdash; PORTFOLIO &amp; SYSTEMS DOSSIER</span>
+          <span>B.SC. COMPUTER ENGINEERING @ IUST</span>
+          <span><a href="resume.pdf" target="_blank" rel="noopener noreferrer">CURRICULUM VITAE (PDF) &nearr;</a></span>
+        </div>
+
+        <div class="hero-stage">
+          <div class="hero-headline-col">
+            <h1 class="hero-display">
+              Building <em>resilient</em> systems,<br>
+              sharp ML models &amp;<br>
+              <span class="ink-highlight">tactile software.</span>
+            </h1>
+
+            <p class="hero-lede">
+              I&apos;m <strong>Mohammad Yavari</strong> &mdash; an AI/ML &amp; backend engineer in Tehran studying
+              Computer Engineering at Iran University of Science and Technology. I design Go microservices
+              with real observability, parameter-efficient vision models, offline-first apps, and a 2D pixel-art
+              action-platformer in Godot.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-ink" href="#projects">Inspect Selected Work &darr;</a>
+              <a class="btn btn-outline" href="https://github.com/myavarih" target="_blank" rel="noopener noreferrer">GitHub (@myavarih)</a>
+              <a class="btn btn-outline" href="https://linkedin.com/in/myavarih" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a class="btn btn-outline" href="resume.pdf" target="_blank" rel="noopener noreferrer">Resume PDF &nearr;</a>
+            </div>
+          </div>
+
+          <figure class="hero-map-box" aria-label="Interactive engineering system map">
+            <div class="map-head">
+              <span>SYSTEM MAP // CLICK ANY DOMAIN TO FILTER WORK</span>
+              <button type="button" id="map-reset" class="caption-btn">All (06)</button>
+            </div>
+            <div class="map-stage" id="system-map">
+              <svg class="map-wires" viewBox="0 0 420 260" preserveAspectRatio="none" aria-hidden="true">
+                <path class="wire" data-wire="backend" d="M 210 130 C 160 130, 140 62, 102 62" />
+                <path class="wire" data-wire="ai" d="M 210 130 C 260 130, 280 62, 318 62" />
+                <path class="wire" data-wire="apps" d="M 210 130 C 160 130, 140 198, 102 198" />
+                <path class="wire" data-wire="games" d="M 210 130 C 260 130, 280 198, 318 198" />
+              </svg>
+
+              <div class="map-hub" aria-hidden="true">
+                <span>MY</span>
+                <small>CORE</small>
+              </div>
+
+              <button type="button" class="map-node node-tl" data-domain="backend" data-filter="backend">
+                <span class="node-id">01</span>
+                <strong>Go &amp; SRE</strong>
+                <span class="node-sub">gRPC &middot; K8s &middot; OTel</span>
+              </button>
+
+              <button type="button" class="map-node node-tr" data-domain="ai" data-filter="ai">
+                <span class="node-id">02</span>
+                <strong>AI &amp; ML</strong>
+                <span class="node-sub">PyTorch &middot; CLIP &middot; pgvector</span>
+              </button>
+
+              <button type="button" class="map-node node-bl" data-domain="apps" data-filter="apps">
+                <span class="node-id">03</span>
+                <strong>Native Apps</strong>
+                <span class="node-sub">Rust &middot; Kotlin &middot; Flutter</span>
+              </button>
+
+              <button type="button" class="map-node node-br" data-domain="games" data-filter="apps">
+                <span class="node-id">04</span>
+                <strong>Godot Games</strong>
+                <span class="node-sub">Godot 4.8 &middot; GDScript</span>
+              </button>
+            </div>
+            <figcaption class="map-readout" id="map-readout">
+              <span><strong>All Domains:</strong> 6 featured systems across Go, PyTorch, Rust/Kotlin, Flutter &amp; Godot.</span>
+              <a href="#projects" id="map-jump" class="map-jump">View &darr;</a>
+            </figcaption>
+          </figure>
+        </div>
+
+        <dl class="dossier-ribbon" aria-label="Key engineer facts">
+          <div>
+            <dt>Primary Craft</dt>
+            <dd>Go Microservices &middot; Applied AI/ML &middot; SRE</dd>
+          </div>
+          <div>
+            <dt>Core Languages</dt>
+            <dd>Go, Python, Rust, Kotlin, Dart, SQL, GDScript</dd>
+          </div>
+          <div>
+            <dt>Recognition</dt>
+            <dd>Rank 320 Konkour (2023) &middot; CESA Award (2025)</dd>
+          </div>
+          <div>
+            <dt>Spoken</dt>
+            <dd>Persian (Native) &middot; English (C1) &middot; German (A1)</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="projects" class="section" data-blueprint-label="SEC-01 // SELECTED WORK">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-index">SECTION 01</p>
+            <h2>Selected Work</h2>
+          </div>
+          <div class="section-controls">
+            <div class="filter-bar" role="group" aria-label="Filter projects by category">
+              <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All <span>06</span></button>
+              <button type="button" class="filter-btn" data-filter="backend" aria-pressed="false">Backend &amp; SRE <span>04</span></button>
+              <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">AI &amp; ML <span>02</span></button>
+              <button type="button" class="filter-btn" data-filter="apps" aria-pressed="false">Apps &amp; Games <span>03</span></button>
+            </div>
+            <p class="section-count" id="project-count" aria-live="polite">Showing 6 of 6 projects</p>
+          </div>
+        </div>
+
+        <div class="project-grid" id="project-grid">
+          <!-- Featured full-width lead project -->
+          <article class="project-card project-lead" data-categories="backend apps ai">
+            <div class="lead-main">
+              <div class="card-kicker-row">
+                <span class="card-num">01</span>
+                <span class="card-cat">LOCAL-FIRST FINTECH &amp; AI</span>
+                <a class="card-link" href="https://github.com/EyeCatchinglyStrong/SmartFinance" target="_blank" rel="noopener noreferrer">github.com/EyeCatchinglyStrong/SmartFinance &nearr;</a>
+              </div>
+              <h3>SmartFinance</h3>
+              <p class="card-desc">
+                Privacy-first personal finance platform built for the Iranian financial ecosystem &mdash;
+                combining on-device encrypted SMS transaction parsing, a 5-tier hybrid AI categorization cascade,
+                and read-only multi-chain crypto tracking.
+              </p>
+              <ul class="card-bullets">
+                <li><strong>Privacy by construction:</strong> raw SMS parsing and PII scrubbing never leave Android; stored in encrypted SQLite (<code>drift</code> + <code>SQLCipher</code>) with exact <code>int64</code> Rials arithmetic.</li>
+                <li><strong>Polyglot architecture:</strong> Go 1.26 core API (Gin, GORM, Wire DI, gRPC, PostgreSQL, Redis, RabbitMQ), Python 3.12 AI service (ONNX Runtime, <code>pgvector</code>), Flutter app, and Buf Protobuf contracts.</li>
+                <li><strong>Observable by default:</strong> instrumented end-to-end with OpenTelemetry and Prometheus across core and AI services.</li>
+              </ul>
+              <ul class="chip-row" aria-label="Technologies used">
+                <li>Go 1.26</li>
+                <li>Python 3.12</li>
+                <li>Flutter / Dart</li>
+                <li>gRPC &amp; Protobuf</li>
+                <li>SQLCipher</li>
+                <li>pgvector</li>
+              </ul>
+            </div>
+
+            <aside class="cascade-widget" aria-label="SmartFinance L0 to L4 categorization cascade">
+              <div class="widget-head">
+                <span>ARCHITECTURE // CATEGORIZATION CASCADE</span>
+                <span class="widget-hint">Click any tier</span>
+              </div>
+              <ol class="cascade-steps" id="cascade-steps">
+                <li class="is-active" data-tier="0">
+                  <button type="button" class="cascade-btn" aria-pressed="true">
+                    <span class="tier-id">L0</span>
+                    <span class="tier-name">User Rules</span>
+                    <span class="tier-loc">On-device</span>
+                  </button>
+                </li>
+                <li data-tier="1">
+                  <button type="button" class="cascade-btn" aria-pressed="false">
+                    <span class="tier-id">L1</span>
+                    <span class="tier-name">Deterministic Rules</span>
+                    <span class="tier-loc">On-device</span>
+                  </button>
+                </li>
+                <li data-tier="2">
+                  <button type="button" class="cascade-btn" aria-pressed="false">
+                    <span class="tier-id">L2</span>
+                    <span class="tier-name">Local Dictionary</span>
+                    <span class="tier-loc">On-device</span>
+                  </button>
+                </li>
+                <li data-tier="3">
+                  <button type="button" class="cascade-btn" aria-pressed="false">
+                    <span class="tier-id">L3</span>
+                    <span class="tier-name">pgvector kNN</span>
+                    <span class="tier-loc">AI Service</span>
+                  </button>
+                </li>
+                <li data-tier="4">
+                  <button type="button" class="cascade-btn" aria-pressed="false">
+                    <span class="tier-id">L4</span>
+                    <span class="tier-name">Cloud LLM Fallback</span>
+                    <span class="tier-loc">Scrubbed PII</span>
+                  </button>
+                </li>
+              </ol>
+              <p class="cascade-detail" id="cascade-detail">
+                <strong>L0 User Rules:</strong> Explicit merchant &amp; category overrides defined by the user resolve immediately on-device with zero network calls.
+              </p>
+            </aside>
+          </article>
+
+          <article class="project-card" data-categories="backend">
+            <div class="card-kicker-row">
+              <span class="card-num">02</span>
+              <span class="card-cat">CLOUD-NATIVE &amp; SRE</span>
+              <a class="card-link" href="https://github.com/myavarih/SRE-Hands-On" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+            </div>
+            <h3>SRE-Hands-On</h3>
+            <p class="card-desc">
+              5-service Go 1.24 Clean Architecture e-commerce platform deployed on Kubernetes v1.36 via
+              ArgoCD GitOps with zero-data-loss HA Postgres and unified observability.
+            </p>
+            <ul class="card-bullets">
+              <li>Gin API gateways fronting gRPC domain services with strict Clean Architecture boundaries.</li>
+              <li>CloudNativePG synchronous HA PostgreSQL 17 (<code>RPO=0</code>) managed declaratively via ArgoCD.</li>
+              <li>Unified traces, metrics, and logs across OpenTelemetry, Prometheus, Grafana, and Elasticsearch.</li>
+            </ul>
+            <ul class="chip-row" aria-label="Technologies used">
+              <li>Go 1.24</li>
+              <li>Kubernetes v1.36</li>
+              <li>ArgoCD</li>
+              <li>CloudNativePG</li>
+              <li>gRPC</li>
+              <li>OpenTelemetry</li>
+            </ul>
+          </article>
+
+          <article class="project-card" data-categories="ai">
+            <div class="card-kicker-row">
+              <span class="card-num">03</span>
+              <span class="card-cat">DEEP LEARNING RESEARCH</span>
+              <a class="card-link" href="https://github.com/myavarih/CLIP-LoRA" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+            </div>
+            <h3>CLIP-LoRA</h3>
+            <p class="card-desc">
+              Parameter-efficient fine-tuning (LoRA) on OpenAI CLIP (<code>ViT-B/16</code>) in PyTorch 2.x across
+              4 fine-grained vision datasets with interpretability diagnostics.
+            </p>
+            <ul class="card-bullets">
+              <li>Trained ~0.15% of weights (<code>r=2</code>) while keeping zero-shot generalization intact.</li>
+              <li>Lifted 32-shot walnut grading from <strong>22.26% &rarr; 62.82%</strong> with only <strong>&minus;1.93%</strong> ImageNet forgetting.</li>
+              <li>Audited spatial focus and embedding geometry via EigenCAM overlays and t-SNE projections.</li>
+            </ul>
+            <ul class="chip-row" aria-label="Technologies used">
+              <li>PyTorch 2.x</li>
+              <li>OpenAI CLIP</li>
+              <li>LoRA / PEFT</li>
+              <li>EigenCAM</li>
+              <li>t-SNE</li>
+            </ul>
+          </article>
+
+          <article class="project-card" data-categories="backend">
+            <div class="card-kicker-row">
+              <span class="card-num">04</span>
+              <span class="card-cat">DISTRIBUTED SYSTEMS &middot; TEAM</span>
+              <span class="card-link card-link-muted">Private Monorepo</span>
+            </div>
+            <h3>Agha Ansari</h3>
+            <p class="card-desc">
+              Containerized Go microservices and Next.js 16 platform engineered with full 3-pillar
+              observability, automated load testing, and GitLab CI/CD pipelines.
+            </p>
+            <ul class="card-bullets">
+              <li>Go 1.25 multi-module workspace (<code>gateway</code>, <code>user_service</code>, <code>submission_service</code>, shared <code>pkg</code>) using Gin, gRPC, and Wire DI.</li>
+              <li>Next.js 16, React 19, TypeScript, Redux Toolkit, TanStack Query, Tailwind CSS, Playwright &amp; Cypress.</li>
+              <li>Full telemetry stack: OpenTelemetry, Tempo, Prometheus, Grafana, Loki, Promtail, and Alertmanager.</li>
+            </ul>
+            <ul class="chip-row" aria-label="Technologies used">
+              <li>Go 1.25</li>
+              <li>Gin &amp; gRPC</li>
+              <li>Next.js 16</li>
+              <li>TypeScript</li>
+              <li>Tempo / Loki / Grafana</li>
+            </ul>
+          </article>
+
+          <article class="project-card" data-categories="apps backend">
+            <div class="card-kicker-row">
+              <span class="card-num">05</span>
+              <span class="card-cat">CROSS-PLATFORM AUDIO</span>
+              <a class="card-link" href="https://github.com/myavarih/RadioComp" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+            </div>
+            <h3>RadioComp</h3>
+            <p class="card-desc">
+              Cross-platform music player for Android, Windows, and Linux pairing a Kotlin Compose Multiplatform
+              UI with a 9-crate Rust audio engine and offline-first Local Mode.
+            </p>
+            <ul class="card-bullets">
+              <li>Compose Multiplatform UI on Android (Media3/ExoPlayer) and Desktop (libVLC), bridged via UniFFI to Tokio and pure-Rust FLAC decoding (<code>claxon</code>).</li>
+              <li>Engineered Local Mode, fixed LWW sync and offline playback edge cases, overhauled Tracks UX, and added Unison JamProtocol + Guess Song/Lyrics modes.</li>
+              <li>Includes a TypeScript Cloudflare Worker proxy and GitHub Actions CI building native Rust Android libraries.</li>
+            </ul>
+            <ul class="chip-row" aria-label="Technologies used">
+              <li>Kotlin</li>
+              <li>Compose Multiplatform</li>
+              <li>Rust</li>
+              <li>UniFFI</li>
+              <li>Cloudflare Workers</li>
+            </ul>
+          </article>
+
+          <article class="project-card project-game" data-categories="apps">
+            <div class="card-kicker-row">
+              <span class="card-num">06</span>
+              <span class="card-cat card-cat-accent">INDIE GAME &middot; IN DEVELOPMENT</span>
+              <a class="card-link" href="https://github.com/myavarih/BlinkShot" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+            </div>
+            <h3>BlinkShot</h3>
+            <p class="card-desc">
+              A fast-paced 2D pixel-art action-platformer currently in active development in Godot 4.8 &mdash;
+              built around fluid movement, grappling, sword combat, and pixel-perfect camera invariants.
+            </p>
+            <ul class="card-bullets">
+              <li>Core gameplay systems: tight movement, double jump, dash, wall grab, sword &amp; pulse combat, grapple room, NPC dialogue, shop interiors, and F5/F9 save/load.</li>
+              <li>Enforced sub-pixel anti-jitter camera and sprite invariants so hand-crafted pixel art stays razor-sharp.</li>
+              <li>Backed by headless Godot unit tests, input-trace regression checks, and automated screenshot playtests.</li>
+            </ul>
+            <ul class="chip-row" aria-label="Technologies used">
+              <li>Godot 4.8</li>
+              <li>GDScript</li>
+              <li>2D Pixel Art</li>
+              <li>Game Systems</li>
+              <li>Headless QA</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="research" class="section section-ruled" data-blueprint-label="SEC-02 // RESEARCH & COMPILERS">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-index">SECTION 02</p>
+            <h2>Research, Compilers &amp; Vision</h2>
+          </div>
+          <p class="section-note">Verified benchmarks, compilers &amp; team systems</p>
+        </div>
+
+        <div class="ledger-list">
+          <article class="ledger-row">
+            <div class="ledger-title">
+              <span class="ledger-code">R-01</span>
+              <h3><a href="https://github.com/myavarih/ASVspoof" target="_blank" rel="noopener noreferrer">ASVspoof &nearr;</a></h3>
+              <span class="ledger-tag">Audio Security &middot; PyTorch</span>
+            </div>
+            <p>
+              Benchmarked 13 acoustic feature (MFCC, LFCC, CQCC, SincConv) &times; neural architecture (CNN, Res2Net,
+              LCNN, RawNet2) pairs on ASVspoof 2019 LA. <code>LFCC + LCNN</code> achieved <strong>0.50% Dev EER</strong>
+              and <strong>16.39% Eval EER</strong> (0.0311 Eval min-tDCF).
+            </p>
+          </article>
+
+          <article class="ledger-row">
+            <div class="ledger-title">
+              <span class="ledger-code">R-02</span>
+              <h3><a href="https://github.com/myavarih/NNGraphDSL" target="_blank" rel="noopener noreferrer">NNGraphDSL &nearr;</a></h3>
+              <span class="ledger-tag">Compilers &middot; ANTLR4</span>
+            </div>
+            <p>
+              ANTLR4 compiler in Python inspired by the NADER paper that parses a custom <code>.nng</code> neural-architecture
+              DSL &mdash; supporting residual skip connections and parallel branches &mdash; and generates runnable PyTorch 2.x code.
+            </p>
+          </article>
+
+          <article class="ledger-row">
+            <div class="ledger-title">
+              <span class="ledger-code">R-03</span>
+              <h3><a href="https://github.com/myavarih/PetYar-Backend" target="_blank" rel="noopener noreferrer">PetYar-Backend &nearr;</a></h3>
+              <span class="ledger-tag">Go 1.24 &middot; 6-Person Team</span>
+            </div>
+            <p>
+              Clean Architecture Go backend (Gin, Wire DI, GORM) with REST APIs, real-time WebSocket chat, RBAC admin,
+              wallet transactions, PostgreSQL, Redis, RabbitMQ, S3 storage, and Prometheus/Grafana/Loki observability.
+            </p>
+          </article>
+
+          <article class="ledger-row">
+            <div class="ledger-title">
+              <span class="ledger-code">R-04</span>
+              <h3><a href="https://github.com/myavarih/CVSodukoSolution" target="_blank" rel="noopener noreferrer">CVSodukoSolution &nearr;</a></h3>
+              <span class="ledger-tag">Computer Vision &middot; ONNX</span>
+            </div>
+            <p>
+              4-phase OpenCV + 2-stage PyTorch CNN + MRV backtracking pipeline extracting and solving printed English
+              and Farsi Sudokus, deployed with Streamlit and ONNX/TorchScript export.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section" data-blueprint-label="SEC-03 // TECHNICAL STACK">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-index">SECTION 03</p>
+            <h2>Technical Stack</h2>
+          </div>
+          <p class="section-note">Tools shipped in real codebases</p>
+        </div>
+
+        <div class="stack-matrix">
+          <div class="stack-col">
+            <h3>01 / Languages</h3>
+            <ul>
+              <li>Go</li>
+              <li>Python</li>
+              <li>SQL</li>
+              <li>C / C++</li>
+              <li>Rust</li>
+              <li>Kotlin</li>
+              <li>TypeScript</li>
+              <li>Dart</li>
+              <li>GDScript</li>
+              <li>Bash</li>
+            </ul>
+          </div>
+          <div class="stack-col">
+            <h3>02 / AI, ML &amp; Vision</h3>
+            <ul>
+              <li>PyTorch</li>
+              <li>TensorFlow</li>
+              <li>CLIP &amp; LoRA / PEFT</li>
+              <li>OpenCV</li>
+              <li>ONNX Runtime</li>
+              <li>NumPy &amp; Pandas</li>
+              <li>scikit-learn</li>
+              <li>librosa &amp; SciPy</li>
+              <li>Streamlit</li>
+            </ul>
+          </div>
+          <div class="stack-col">
+            <h3>03 / Backend &amp; Data</h3>
+            <ul>
+              <li>Gin</li>
+              <li>gRPC &amp; Protobuf</li>
+              <li>Wire DI</li>
+              <li>GORM</li>
+              <li>FastAPI</li>
+              <li>WebSockets</li>
+              <li>PostgreSQL / pgvector</li>
+              <li>Redis</li>
+              <li>RabbitMQ</li>
+              <li>S3 Storage</li>
+            </ul>
+          </div>
+          <div class="stack-col">
+            <h3>04 / Cloud &amp; SRE</h3>
+            <ul>
+              <li>Docker</li>
+              <li>Kubernetes</li>
+              <li>ArgoCD (GitOps)</li>
+              <li>Linux</li>
+              <li>OpenTelemetry</li>
+              <li>Prometheus</li>
+              <li>Grafana</li>
+              <li>Loki &amp; Tempo</li>
+              <li>Elasticsearch</li>
+            </ul>
+          </div>
+          <div class="stack-col">
+            <h3>05 / Apps &amp; Low-Level</h3>
+            <ul>
+              <li>Next.js &amp; React</li>
+              <li>Flutter &amp; SQLCipher</li>
+              <li>Compose Multiplatform</li>
+              <li>Godot 4.8</li>
+              <li>ANTLR4</li>
+              <li>ESP32 / PlatformIO</li>
+              <li>xv6 (RISC-V)</li>
+              <li>Gem5</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="background" class="section section-ruled" data-blueprint-label="SEC-04 // BACKGROUND">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-index">SECTION 04</p>
+            <h2>Background &amp; Recognition</h2>
+          </div>
+        </div>
+
+        <div class="bg-columns">
+          <div class="bg-col">
+            <h3>Education</h3>
+            <ul class="bg-list">
+              <li>
+                <span class="bg-year">2023 &ndash; PRESENT</span>
+                <strong>B.Sc. in Computer Engineering</strong>
+                <span class="bg-sub">Iran University of Science and Technology (IUST)</span>
+              </li>
+              <li>
+                <span class="bg-year">2023</span>
+                <strong>High School Diploma</strong>
+                <span class="bg-sub">Mofid High School</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="bg-col">
+            <h3>Honors</h3>
+            <ul class="bg-list">
+              <li>
+                <span class="bg-year">2025</span>
+                <strong>CESA Award</strong>
+                <span class="bg-sub">Harekat International Festival</span>
+              </li>
+              <li>
+                <span class="bg-year">2023</span>
+                <strong>Rank 320</strong>
+                <span class="bg-sub">Konkour National University Entrance Exam</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="bg-col">
+            <h3>Leadership</h3>
+            <ul class="bg-list">
+              <li>
+                <span class="bg-year">2024 &ndash; 2025</span>
+                <strong>CESA Member</strong>
+                <span class="bg-sub">Computer Engineering Scientific Association, IUST &mdash; organized TechRoad 1 &amp; 2 and ELMOCPC.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section" data-blueprint-label="SEC-05 // CONTACT">
+      <div class="container">
+        <div class="contact-sheet">
+          <div class="contact-main">
+            <p class="section-index">SECTION 05</p>
+            <h2>Let&apos;s build something <em>worth shipping.</em></h2>
+            <p class="contact-copy">
+              Open to research collaborations, software engineering internships, and challenging backend,
+              distributed systems, or applied AI/ML work.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-ink" href="mailto:myavarih@gmail.com">myavarih@gmail.com</a>
+            <button type="button" id="copy-email" class="btn btn-outline" data-email="myavarih@gmail.com">Copy Email</button>
+            <a class="btn btn-outline" href="https://github.com/myavarih" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+            <a class="btn btn-outline" href="https://linkedin.com/in/myavarih" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
+            <a class="btn btn-outline" href="resume.pdf" target="_blank" rel="noopener noreferrer">CV PDF &nearr;</a>
+          </div>
+          <p id="copy-status" class="sr-only" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Mohammad Yavari &mdash; Tehran, Iran</p>
+      <p>Press <kbd>/</kbd> for index &middot; Press <kbd>X</kbd> for blueprint grid &middot; Zero external dependencies</p>
+    </div>
+  </footer>
+
+  <!-- Command Palette Dialog -->
+  <div class="cmd-backdrop" id="cmd-backdrop" hidden>
+    <div class="cmd-dialog" role="dialog" aria-modal="true" aria-labelledby="cmd-title">
+      <div class="cmd-head">
+        <span id="cmd-title">QUICK INDEX</span>
+        <button type="button" id="cmd-close" class="caption-btn" aria-label="Close command palette">ESC</button>
+      </div>
+      <input type="text" id="cmd-input" class="cmd-input" placeholder="Jump to project, toggle blueprint grid, copy email..." autocomplete="off">
+      <ul class="cmd-list" id="cmd-list" role="listbox"></ul>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
